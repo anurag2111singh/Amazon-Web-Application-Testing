@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-09T14:02:08 IST" name="Default suite" finished-at="2025-12-09T14:03:00 IST" duration-ms="52107">
+    <groups>
+    </groups>
+    <test started-at="2025-12-09T14:02:08 IST" name="Default test" finished-at="2025-12-09T14:03:00 IST" duration-ms="52107">
+      <class name="Automation_Project_2.Amazon_Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Automation_Project_2.Amazon_Test@1ce24091]" started-at="2025-12-09T14:02:08 IST" name="setup" finished-at="2025-12-09T14:02:18 IST" duration-ms="10395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="SearchShoes()[pri:1, instance:Automation_Project_2.Amazon_Test@1ce24091]" started-at="2025-12-09T14:02:18 IST" name="SearchShoes" finished-at="2025-12-09T14:02:19 IST" duration-ms="1484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchShoes -->
+        <test-method signature="SubmitSearchShoes()[pri:2, instance:Automation_Project_2.Amazon_Test@1ce24091]" started-at="2025-12-09T14:02:19 IST" name="SubmitSearchShoes" finished-at="2025-12-09T14:02:24 IST" duration-ms="4524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitSearchShoes -->
+        <test-method signature="NikeCheckbox()[pri:3, instance:Automation_Project_2.Amazon_Test@1ce24091]" started-at="2025-12-09T14:02:24 IST" name="NikeCheckbox" finished-at="2025-12-09T14:02:26 IST" duration-ms="2032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NikeCheckbox -->
+        <test-method signature="Scroll()[pri:4, instance:Automation_Project_2.Amazon_Test@1ce24091]" started-at="2025-12-09T14:02:26 IST" name="Scroll" finished-at="2025-12-09T14:02:28 IST" duration-ms="2179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Scroll -->
+        <test-method signature="GoToShoe1()[pri:5, instance:Automation_Project_2.Amazon_Test@1ce24091]" started-at="2025-12-09T14:02:28 IST" name="GoToShoe1" finished-at="2025-12-09T14:02:29 IST" duration-ms="1034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GoToShoe1 -->
+        <test-method signature="ATC_And_Buy()[pri:6, instance:Automation_Project_2.Amazon_Test@1ce24091]" started-at="2025-12-09T14:02:29 IST" name="ATC_And_Buy" finished-at="2025-12-09T14:02:59 IST" duration-ms="30153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ATC_And_Buy -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation_Project_2.Amazon_Test@1ce24091]" started-at="2025-12-09T14:02:59 IST" name="tearDown" finished-at="2025-12-09T14:03:00 IST" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Automation_Project_2.Amazon_Test -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
